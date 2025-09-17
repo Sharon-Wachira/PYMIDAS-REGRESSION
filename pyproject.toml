@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "pymidas"
+version = "0.1.0"
+description = "General-purpose Python library for MIDAS regressions with mixed-frequency data."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+
+[tool.hatch.version]
+path = "src/pymidas/__init__.py"
+[tool.hatch.build.targets.wheel]
+packages = ["src/pymidas"]
